@@ -1,0 +1,95 @@
+4. Section A
+4.1. Question 1
+Question 1
+ 
+
+50 Marks
+
+ 
+
+Study the scenario and complete the questions that follow:
+
+ 
+
+ER visit scheduler.
+
+Dr. Lagertha Lothbrok heads a private clinic. Recently, she has acquired an emergency room to expand her services. She typically receives patients with varying levels of conditions, as such[N1] . She has decided on a rating system to prioritise patients with more critical conditions. When patients are added to the schedule, they are given a priority level from 1 to 5 (5 being the highest priority) and patients are seen in order of priority. A patient file (object) is created upon arrival to record the name, surname, and ID number. The patient is then added to the schedule and a priority level is assigned to the patient object. The patient is then consulted when it is his/her turn, and a status is assigned to the patient after consultation (such as, “Follow-up required”, “Referred to specialist” etc…). She would like to store patient information and the status in a text file for review. Dr. Lothbrok wants to use a system to help with the scheduling.
+
+Source: Kishinkwa, (2024)
+
+ 
+
+You are tasked with creating a Python application that helps the emergency room schedule patients for doctor consultations, by implementing a data structure to keep track of incoming patients. You must select an appropriate data structure to maintain the schedule and ensure that critical patients are catered to first. Your application must have the following:
+
+ 
+
+A patient class: Stores the patient’s name, surname, and ID number. Includes a method to print the patient’s information.
+(5 Marks)
+
+ 
+
+A scheduler class: Used to add patient objects to the schedule, retrieve the next patient, print the list of patients waiting, save patient consultations to a file (in order of occurrence), and read the patient consultations file.
+(15 Marks)
+
+ 
+
+A class that implements your data structure: Used to maintain the data structure used to schedule patients.
+(20 Marks)
+
+ 
+
+A main menu: Used for navigating the application. The main menu must display options for all functionalities of the application and must use a sentinel to keep displaying the menu until the application is terminated.
+(10 Marks)
+
+ 
+
+End of Question 1
+4. Section A
+4.2. Question 2
+Question 2
+ 
+
+50 Marks
+
+ 
+
+Study the scenario and complete the questions that follow:
+
+ 
+
+Social Media Connections Manager
+
+Social media networks use network analysis to discover patterns hidden within the structure of the network. To do this, graph theory is relied upon. In these networks, individual users are represented by nodes, and the relationships/connections between these users are represented by edges.
+
+Source: Yuksel, E (2022) [Online] https://medium.com/@emreeyukseel/a-brief-introduction-to-social-network-analysis-2d13427f5189 [Accessed on: 19/01/2024] 
+
+
+
+Your task is to simulate this analysis by creating a Python application that implements graph theory to achieve this. Your application must have the following:
+
+ 
+
+A connections manager class with the following methods:
+Add user.
+Add connection.
+View all users.
+View all connections.
+Display a graph showing all connections in the network.
+(39 Marks)
+
+ 
+
+A main menu to select options (the menu must be displayed to the user until the application terminates.
+(11 Marks)
+
+You must employ OOP in the creation of your application.
+
+ 
+
+ 
+
+End of Question 2
+
+
+ 
+

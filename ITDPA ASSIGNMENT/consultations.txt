@@ -1,0 +1,3 @@
+Anne Smith (ID: 47290) - Status: Follow-up required
+Anne Smith (ID: 47290) - Status: Follow-up required
+{patient.name} {patient.surname} (ID: {patient.id_number}) - Status: {status}{patient.name} {patient.surname} (ID: {patient.id_number}) - Status: {status}{patient.name} {patient.surname} (ID: {patient.id_number}) - Status: {status}{patient.name} {patient.surname} (ID: {patient.id_number}) - Status: {status}

@@ -1,0 +1,223 @@
+3. Deliverable 1: Database system using Oracle DBMS
+Deliverable 1
+ 
+
+50 Marks
+ 
+
+ Study the scenario and complete the questions that follow:
+
+Video Reservation Database System
+
+A local video rental service has contacted you to develop a database to electronically facilitate a streamlined reservation and rental process. The database assist in managing member, title, copy of title, and rental information to provide users with an efficient and enjoyable video rental and reservation experience. The database will store detailed member information, including attributes such as identity (a unique identifier for each member), last name, first name, address, city, phone number, and join date, which records when a member became part of the platform. Each member can reserve multiple titles associated with their identity. At the same time, each title can be reserved by many members, allowing for multiple users to access the same content. The title keeps the catalog of video titles available in the reservation system including identity for each title, title name, description, rating, category, and release date. These attributes help users browse and select right titles for reservation.
+
+A copy of title representing instances of a title and comprising of a unique identifier for each copy and status (indicating whether the copy is available for reservation or not) is being kept. Each title can have many copies associated with it and thus, ensuring that multiple physical copies of the same title are available for members to reserve.
+
+ 
+
+A rental records transaction when members rent titles. Each rental transaction is associated with a specific copy of a title, ensuring that only one member can rent a particular copy at a time. Specific information such as book date (when the rental was initiated), account rental date (when the rental was added to the member's account), and expiry rental date (when the rental period expires) are kept for the rental transaction. Each rental transaction is associated with a specific member, indicating the user who rented the copy. The complete Entity Relationship Diagram (ERD) for the proposed database model comprising of all entities involved and their respective attributes are presented in the Figure 1 as shown below.
+
+
+ 
+
+ 
+
+Figure 1: Entity Relationship Diagram (ERD)
+
+Implementation of the above database model will facilitate effective reservation and rental management processes.
+
+ 
+
+Source: Obaro Adewale (2024)
+
+ 
+
+Questions for Consideration Under Deliverable 1
+
+Use the above scenario to answer the questions that follows:
+
+ 
+
+1.1 Data Definition Language operations
+
+a. Using SQL queries, create the five (5) identified tables from the scenario including ALL related Primary and Foreign constraints where appropriate. 
+
+ (15 Marks)
+
+b. Store at least five (5) records into each table created in 1.1. a using INSERT statement.   
+
+ (10 Marks)
+
+ 
+
+1.2. Data Selection and Manipulation Operations 
+
+a. Write a query to change the price of the one of the movies in the TITLE table to 200 using an UPDATE statement.   
+
+ (4 Marks)
+
+ 
+
+b. Display the result of the query after performing the update task in 1.2. a. 
+
+ (1 Marks)
+
+ 
+
+c. Create a report that contains each customer’s history of renting videos using the SELECT statement. Be sure to include the customer’s name, title of unavailable movie (Rented), book_date of the rental, and duration of rentals (calculated as account_rental_date minus book_date) for the reporting period.     
+
+ (4 Marks)
+
+ 
+
+1.3. Views, Index and Function (Stored Procedure) 
+
+a. Create a view named “MemberInfo” that contains all member’s information. 
+
+ (2 Marks)
+
+ 
+
+b. Obtain and display the result of the created view descending order using member identity. 
+
+ (2 Marks)
+
+  
+
+c. Create a view named MOVIE_VIEW to show the list of movie titles, the availability of each copy, and its expected return date if unavailable (rented out).
+
+  (3 Marks)
+
+ 
+
+d. Display all the result of the created view and order the output by the title.
+
+ (3 Marks)
+
+ 
+
+e. Create an index named “title_description” on the description column in the title table.
+
+ (1 Mark)
+
+ 
+
+f. As a way of giving back to its customers (members), the management of the rental service has decided to give 40% discount on all movie’s title selected (UNAVAILABLE due to being rented out) by its customers. Create a function named "MovieTitleDiscount" that calculates 40% discount for each price in the TITLE table.
+
+ (3 Marks)
+
+ 
+
+ 
+
+g. Use the created function to calculate the new price. Display the title_id, title, current price, and discounted price of the movies. 
+
+ (2 Marks)
+
+                                                                                                      
+
+End of Deliverable 1
+
+4. Deliverable 2: Database management (CRUD Operations) with MongoDB
+Deliverable 2
+ 
+
+50 Marks
+ 
+
+Study the scenario and complete the questions that follow:
+
+Eduvos Enrolment Database System
+
+Enrolment department at Eduvos requires a new enrolment system and has therefore, contacted you to develop the database system for them. The database will keep records of the company’s departments, instructors, modules, and students.
+
+Each department at Eduvos has multiple instructors working under it, though an instructor may only work in a single department. There are many modules offered at Eduvos, each with its own specialised instructor. Some instructors may have multiple modules. Modules are uniquely identified by a code – the first three letters of its name, followed by an auto-incremented number.
+
+The classes at Eduvos are limited to at most fifty (50) students, who should have an average of ten (10) modules per year. Students are uniquely identified by their student numbers and all their details are stored on the system.The implementation of the above database design will facilitate efficient management of students, subject allocation, exams schedule, and departmental operations, supporting academic excellence and administrative processes within the institution.
+
+ 
+
+Source: Obaro Adewale (2024)
+
+ 
+
+Note: 
+
+In this section, all questions must be answered using queries only, except the ERD. Hence, failure to write query for any of the question automatically will attract zero (0).  
+All queries in this section must be written in MongoDB platform only.
+Any query written using other DBMS ide will automatically attract zero (0). 
+ 
+
+Questions for Consideration Under Deliverable 2 
+
+Use the above scenario to answer the following questions:
+
+2.1  Identify the entities in the given scenario, establish the applicable relationships between the identified entities and use this information to design an entity relationship diagram. 
+
+ (8 Marks)
+
+ 
+
+2.2 Create a database called EduEnrolment using query.
+
+ (3 Marks)
+
+ 
+
+2.3 Create the identified five (5) collections in the given scenario.  
+
+ (5 Marks)
+
+ 
+
+2.4 Store at least five (5) records into each table (collection) based on the identified attributes into each entity. 
+
+(15 Marks)
+
+ 
+
+ 
+
+2.5 Select all students (STUDENT) sorted by student name in ascending order.  
+
+ (3 Marks)
+
+ 
+
+2.6 Select all instructors (INSTRUCTOR) sorted by instructor identity in ascending and instructor name in descending order.
+
+   (3 Marks)
+
+ 
+
+2.7 Write a query to obtain (find) the information of students (STUDENT) whose names begin with 'A'.
+
+ (3 Marks)
+
+ 
+
+2.8 Update the MODULE collection by setting/changing any of its existing records to a new value and display the records in the MODULE collection to confirm the effect of the update operation. 
+
+(3 Marks)
+
+ 
+
+2.9 Due to dynamic working requirements at Eduvos, an instructor resigned and ought to be deleted.  Create a query capable of deleting the record of the instructor who resigned to prevent data inconsistency. Use any instructor ID of your choice, e.g. instructorID 50001.
+
+ (3 Marks)
+
+ 
+
+2.10 Download ALL the database tables (collections) in JSON format and submit them as portfolio of evidence for working with a document database.
+
+Note: Copy the JSON code and paste it into your submission.
+
+(4 Marks)
+
+ 
+
+
+
+End of Deliverable 2
+
+ 
